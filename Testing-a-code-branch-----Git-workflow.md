@@ -10,7 +10,11 @@ This page describes how to test a code branch from GitHub on your local Git copy
 
 ### Run the site locally
 
-```https://github.com/SmithLabGWSPH/SmithLabGWSPH.github.io/wiki/Site-maintenance#1-install-jekyll-locallyz
+```bundle exec jekyll serve --livereload```
+
+### Test the site
+
+Evaluate for the changes you expect to be in this code branch.
 
 ### Put your local copy back to the `master` branch
 
