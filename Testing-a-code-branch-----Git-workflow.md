@@ -14,7 +14,7 @@ This page describes how to test a code branch from GitHub on your local Git copy
 
 ### Test the site
 
-Evaluate for the changes you expect to be in this code branch.
+Evaluate the changes you expect to be in this code branch.
 
 ### Put your local copy back to the `master` branch
 
