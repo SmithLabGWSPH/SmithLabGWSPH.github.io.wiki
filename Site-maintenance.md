@@ -3,7 +3,7 @@
 The workflow is to update and build the website locally, then push the changes to the Github repository.
 
 
-### 3. Run the website locally
+### 1. Run the website locally
 
 ```
 # move (`cd`) to the local repo directory
